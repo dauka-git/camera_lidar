@@ -1,0 +1,8 @@
+numpy<2
+opencv-python
+ultralytics       
+open3d
+filterpy
+os 
+glob  
+cv2           
